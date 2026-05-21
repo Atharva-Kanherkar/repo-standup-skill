@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repo Standup"
+  short_description: "Generate corporate-style standups from repository activity."
+  default_prompt: "Generate a corporate-style standup for this repository: work completed, in progress, blockers, risks, and next steps."
